@@ -1,0 +1,21 @@
+{
+    "app_name": "BP ADMIN",
+    "package_name": "com.bpadmin.app",
+    "version": "1.0.0",
+    "version_code": 100,
+    "website_url": "https:\/\/thisisnot.trafarb.com\/admin\/login.php",
+    "orientation": "portrait",
+    "fullscreen": false,
+    "enable_splash": true,
+    "splash_color": "#6366f1",
+    "splash_duration": 2,
+    "offline_mode": true,
+    "back_button": false,
+    "file_downloads": true,
+    "push_notifications": true,
+    "description": "BP ADMIN is a mobile application designed to provide secure access to the admin login portal at https:\/\/thisisnot.trafarb.com\/admin\/login.php. With BP ADMIN, users can conveniently manage their administrative tasks on-the-go through a streamlined and intuitive interface.",
+    "build_id": "69cd2e16e73b4_1775054358",
+    "app_icon_path": "\/var\/www\/html\/uploads\/app_icon_69cd2e16e73b4_1775054358.png",
+    "splash_icon_path": "\/var\/www\/html\/uploads\/splash_icon_69cd2e16e73b4_1775054358.png",
+    "created_at": "2026-04-01 14:39:19"
+}
